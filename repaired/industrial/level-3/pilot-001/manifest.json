@@ -1,0 +1,50 @@
+{
+  "level": 3,
+  "status": "offline_validated_partial",
+  "source": "https://backroomsarchiveunit.wikidot.com/level-3",
+  "source_geometry_sha256": "255d1cc05dd6f1e02c155f30ba9e141988252f4fe90697599445d6bed63fd924",
+  "source_tile_count": 1083,
+  "patches": [
+    {
+      "file": "level03_arrival_repair.schem",
+      "origin": [
+        29200004,
+        59,
+        29200017
+      ],
+      "size_xyz": [
+        5,
+        8,
+        28
+      ],
+      "sha256": "0073a772d6122c0ea3e315ab30b88fb1b17ee72c1b12417b44d03367a5d1adce",
+      "changed_blocks": 854
+    }
+  ],
+  "clearance_width": [
+    2,
+    3
+  ],
+  "clearance_height": 3,
+  "light_sources": 5,
+  "feet_light": [
+    8,
+    12,
+    100
+  ],
+  "head_light": [
+    9,
+    13,
+    100
+  ],
+  "exterior_core_before": 168,
+  "exterior_core_after": 168,
+  "landmarks": 367,
+  "industrial_bays": 288,
+  "suites": 360,
+  "stairs": 116,
+  "controls": 6,
+  "water": 12949,
+  "portal_remapping": null,
+  "full_zip_sha256": "f2270414585ac128f57f329f37e22b39ee3b6887ef8c903cc3a470f0d097ac30"
+}
