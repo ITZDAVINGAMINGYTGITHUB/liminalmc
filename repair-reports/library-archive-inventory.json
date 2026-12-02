@@ -1,0 +1,775 @@
+{
+  "status": "library inventory only; not uploaded or validated",
+  "complete": true,
+  "scope": "BAU/LiminalMC ZIP filenames visible in ChatGPT Library; outdoor archives are preserved, not repaired",
+  "archives": [
+    {
+      "filename": "BAU_Level_98_Downtown_Diner_FRONTIER.zip",
+      "bytes": 2128500
+    },
+    {
+      "filename": "BAU_Level_148_The_Living_Level_FRONTIER.zip",
+      "bytes": 1402098
+    },
+    {
+      "filename": "BAU_Level_91_The_West_End_FULL.zip",
+      "bytes": 4916132
+    },
+    {
+      "filename": "BAU_Level80_Khogshin_Highway.zip",
+      "bytes": 4238358
+    },
+    {
+      "filename": "BAU_Level_92_Frontier_2.73M.zip",
+      "bytes": 1408153
+    },
+    {
+      "filename": "BAU_Level_58_Water_Wonder_2.07M.zip",
+      "bytes": 1798744
+    },
+    {
+      "filename": "BAU_Level_5_Terror_Hotel_FRONTIER.zip",
+      "bytes": 2797662
+    },
+    {
+      "filename": "BAU_Level_3_Electrical_Station_FRONTIER.zip",
+      "bytes": 5227742
+    },
+    {
+      "filename": "BAU_Level321_Korean_Village.zip",
+      "bytes": 2531623
+    },
+    {
+      "filename": "BAU_Level_3_14_Deep_Well_FULL.zip",
+      "bytes": 2374929
+    },
+    {
+      "filename": "BAU_Level_666_Inferno_Eternus_FRONTIER.zip",
+      "bytes": 2969325
+    },
+    {
+      "filename": "BAU_Manila_Room_Frontier_1.48M.zip",
+      "bytes": 918896
+    },
+    {
+      "filename": "BAU_Fishtopia_Mission_Complete.zip",
+      "bytes": 1755176
+    },
+    {
+      "filename": "BAU_Level_320_The_Dust_Bowl.zip",
+      "bytes": 2751244
+    },
+    {
+      "filename": "BAU_Level_659_The_Sunset_Resort_FULL.zip",
+      "bytes": 3550518
+    },
+    {
+      "filename": "BAU_Level_651_The_Quiet_Civilization_FULL.zip",
+      "bytes": 2535683
+    },
+    {
+      "filename": "BAU_Level_605_Frontier_4.17M.zip",
+      "bytes": 3179618
+    },
+    {
+      "filename": "BAU_Maroon_Town.zip",
+      "bytes": 3778749
+    },
+    {
+      "filename": "BAU_Level_Minus_59_The_Bordemrooms.zip",
+      "bytes": 848820
+    },
+    {
+      "filename": "BAU_You_Cheated_FULL.zip",
+      "bytes": 164978
+    },
+    {
+      "filename": "BAU_Level_338_Detente_11.17M.zip",
+      "bytes": 4491006
+    },
+    {
+      "filename": "BAU_Level_11_Frontier_8.20M.zip",
+      "bytes": 5150644
+    },
+    {
+      "filename": "BAU_Level_521_A_Winter_Night.zip",
+      "bytes": 2838776
+    },
+    {
+      "filename": "BAU_Level_67_Desire_Bakery_FULL.zip",
+      "bytes": 1331398
+    },
+    {
+      "filename": "BAU_Level_800_The_Stone_Apartments_FULL.zip",
+      "bytes": 10216135
+    },
+    {
+      "filename": "BAU_Level_Minus_4_Pilgrims_Descent_1.85M.zip",
+      "bytes": 1061510
+    },
+    {
+      "filename": "BAU_Level_183_Sunset_Hub_FINAL_FRONTIER.zip",
+      "bytes": 9112936
+    },
+    {
+      "filename": "BAU_Level501_The_Library.zip",
+      "bytes": 1993488
+    },
+    {
+      "filename": "BAU_Level_974_Kittys_House_Deluxe.zip",
+      "bytes": 1152574
+    },
+    {
+      "filename": "BAU_Level_Minus_0_Point_of_No_Ascent_63.84M.zip",
+      "bytes": 13024012
+    },
+    {
+      "filename": "BAU_Level_983_Primal_Rainforest_FULL.zip",
+      "bytes": 12018378
+    },
+    {
+      "filename": "BAU_Level_Minus_1_Monochrome_Halls_FULL.zip",
+      "bytes": 3815666
+    },
+    {
+      "filename": "BAU_Level_Minus_2_2.73M.zip",
+      "bytes": 2046382
+    },
+    {
+      "filename": "BAU_Level604_Victorians_Trap.zip",
+      "bytes": 2134854
+    },
+    {
+      "filename": "BAU_Level_974_Kittys_House.zip",
+      "bytes": 303233
+    },
+    {
+      "filename": "BAU_Archive_Campus_2.95M.zip",
+      "bytes": 2018489
+    },
+    {
+      "filename": "BAU_Level_602_Shifting_Beauty_FULL.zip",
+      "bytes": 4557699
+    },
+    {
+      "filename": "BAU_Level_500_Sunset_Waterfront_5.78M.zip",
+      "bytes": 2114070
+    },
+    {
+      "filename": "BAU_Level_903_The_MEGA_Metro_FULL.zip",
+      "bytes": 3083831
+    },
+    {
+      "filename": "BAU_Level_603_BMF_Redrignones_The_Wreck.zip",
+      "bytes": 2322790
+    },
+    {
+      "filename": "BAU_Level777_Elysium.zip",
+      "bytes": 2454822
+    },
+    {
+      "filename": "BAU_Level_456_VM9391_9.26M.zip",
+      "bytes": 4543078
+    },
+    {
+      "filename": "BAU_Level_798_Tunnels_of_Colors_FULL.zip",
+      "bytes": 3622408
+    },
+    {
+      "filename": "BAU_Level_601_The_Calling_Frontier_FULL.zip",
+      "bytes": 4170092
+    },
+    {
+      "filename": "BAU_Level_413_The_Misty_Forest_FULL.zip",
+      "bytes": 5504767
+    },
+    {
+      "filename": "BAU_Level425_Unattainable_Elation.zip",
+      "bytes": 1035051
+    },
+    {
+      "filename": "BAU_Level_401_The_Final_Frontier_FULL.zip",
+      "bytes": 2188021
+    },
+    {
+      "filename": "BAU_Level_399_The_True_Exit_FRONTIER.zip",
+      "bytes": 3426974
+    },
+    {
+      "filename": "BAU_Level_400_Eruption_Ascent_12.40M.zip",
+      "bytes": 6084872
+    },
+    {
+      "filename": "BAU_Level_377_The_Tightrooms_FULL.zip",
+      "bytes": 3378804
+    },
+    {
+      "filename": "BAU_Level341_Ephemerality.zip",
+      "bytes": 607761
+    },
+    {
+      "filename": "BAU_Level_1000_The_Promised_Land_FULL.zip",
+      "bytes": 3486627
+    },
+    {
+      "filename": "BAU_Level_337_The_Kindest_Lie_Ever_Told_FULL.zip",
+      "bytes": 2003690
+    },
+    {
+      "filename": "BAU_Level_329_Sakana_No_Ma.zip",
+      "bytes": 711084
+    },
+    {
+      "filename": "BAU_Level_328_Space_Haven_FULL.zip",
+      "bytes": 4739854
+    },
+    {
+      "filename": "BAU_Level_327_Mall_of_AEON.zip",
+      "bytes": 2614743
+    },
+    {
+      "filename": "BAU_Level324_Digital_Infinity.zip",
+      "bytes": 1469109
+    },
+    {
+      "filename": "BAU_Level_323_The_Last_Stop_1.08M.zip",
+      "bytes": 1239566
+    },
+    {
+      "filename": "BAU_Level_317_Vevo_274_FULL.zip",
+      "bytes": 5197751
+    },
+    {
+      "filename": "BAU_Level_322_The_Deep_Suite_FULL.zip",
+      "bytes": 1798798
+    },
+    {
+      "filename": "BAU_The_Jewelbox.zip",
+      "bytes": 1006094
+    },
+    {
+      "filename": "BAU_Level_311_Resonance_FULL.zip",
+      "bytes": 4026487
+    },
+    {
+      "filename": "BAU_Level312_Snowy_Valley.zip",
+      "bytes": 3344888
+    },
+    {
+      "filename": "BAU_Level_315_Home_Improvement_3M.zip",
+      "bytes": 2244041
+    },
+    {
+      "filename": "BAU_Level_313_Zero_Ice_Ocean_FULL.zip",
+      "bytes": 5047635
+    },
+    {
+      "filename": "BAU_Level_Fun_Frontier_FULL.zip",
+      "bytes": 4190649
+    },
+    {
+      "filename": "BAU_Level_308_The_Shiprooms.zip",
+      "bytes": 1812597
+    },
+    {
+      "filename": "BAU_Level_309_Eversleep_Hotel_1.71M.zip",
+      "bytes": 1222838
+    },
+    {
+      "filename": "BAU_Level_307_Forbidden_Venue_FULL.zip",
+      "bytes": 6813453
+    },
+    {
+      "filename": "BAU_Level310_Stadium.zip",
+      "bytes": 2750153
+    },
+    {
+      "filename": "BAU_Level_Exclamation_Run_For_Your_Life_FULL.zip",
+      "bytes": 1061439
+    },
+    {
+      "filename": "BAU_Level303_Homestead.zip",
+      "bytes": 3005557
+    },
+    {
+      "filename": "BAU_Level_305_Pit_Stop.zip",
+      "bytes": 1084645
+    },
+    {
+      "filename": "BAU_Level_303_1_The_Far_Field_FULL.zip",
+      "bytes": 4731721
+    },
+    {
+      "filename": "BAU_Level_304_Descending_1.32M.zip",
+      "bytes": 1059756
+    },
+    {
+      "filename": "BAU_Level_301_Curious_Tranquility_FULL.zip",
+      "bytes": 3081015
+    },
+    {
+      "filename": "BAU_Level_302_Agono_Kosmo_FULL.zip",
+      "bytes": 7861375
+    },
+    {
+      "filename": "BAU_Level_300_The_Threshold_of_Horizons.zip",
+      "bytes": 1468455
+    },
+    {
+      "filename": "BAU_Level_296_Her_Veil_2.11M.zip",
+      "bytes": 2804037
+    },
+    {
+      "filename": "BAU_Level_271_The_Shrimp_Islands_FULL.zip",
+      "bytes": 6199328
+    },
+    {
+      "filename": "BAU_Level_246_The_Road_FULL.zip",
+      "bytes": 1808365
+    },
+    {
+      "filename": "BAU_Level267_Bloodrooms.zip",
+      "bytes": 1354967
+    },
+    {
+      "filename": "BAU_Level_234_University_of_Cologia_FULL.zip",
+      "bytes": 2045938
+    },
+    {
+      "filename": "BAU_Level_250_The_Sea_of_Twenty_Moons.zip",
+      "bytes": 1678977
+    },
+    {
+      "filename": "BAU_Level_245_Two_Gardens_7.24M.zip",
+      "bytes": 2843702
+    },
+    {
+      "filename": "BAU_Level_245_Garden_of_Peace_and_Withered_Garden_FULL.zip",
+      "bytes": 4309633
+    },
+    {
+      "filename": "BAU_Level205_A_New_Digital_Age.zip",
+      "bytes": 2123449
+    },
+    {
+      "filename": "BAU_Level_225_HVDT.zip",
+      "bytes": 704468
+    },
+    {
+      "filename": "BAU_Level_213_Green_Woods_FULL.zip",
+      "bytes": 7179194
+    },
+    {
+      "filename": "BAU_Level_196_Escape_Route_1.47M.zip",
+      "bytes": 1101724
+    },
+    {
+      "filename": "BAU_Level_191_The_Bar_FULL.zip",
+      "bytes": 1537244
+    },
+    {
+      "filename": "BAU_Level_183_1_Beyond_Sunset_Hub_FULL.zip",
+      "bytes": 3355924
+    },
+    {
+      "filename": "BAU_Level_184_1_The_Daisy_Fields_FULL.zip",
+      "bytes": 4639073
+    },
+    {
+      "filename": "BAU_Level_186_The_Infinite_Alley.zip",
+      "bytes": 1200321
+    },
+    {
+      "filename": "BAU_Level_186_Infinite_Alley_1.15M.zip",
+      "bytes": 987858
+    },
+    {
+      "filename": "BAU_Where_The_Sunset_Sleeps.zip",
+      "bytes": 3633699
+    },
+    {
+      "filename": "BAU_Where_The_Sunset_Sleeps_FULL.zip",
+      "bytes": 3337208
+    },
+    {
+      "filename": "BAU_Level_175_Inimical_Land.zip",
+      "bytes": 5136409
+    },
+    {
+      "filename": "BAU_Level_126_Solitude_Heights_1.52M.zip",
+      "bytes": 1439018
+    },
+    {
+      "filename": "BAU_Level_149_FULL.zip",
+      "bytes": 5185213
+    },
+    {
+      "filename": "BAU_Level_171_FULL.zip",
+      "bytes": 4065634
+    },
+    {
+      "filename": "BAU_Level119_Hanascape.zip",
+      "bytes": 3639267
+    },
+    {
+      "filename": "BAU_Level_119_1_Frightscape_FULL.zip",
+      "bytes": 5999735
+    },
+    {
+      "filename": "BAU_Level_118_The_Campsites_FULL(1).zip",
+      "bytes": 3496536
+    },
+    {
+      "filename": "BAU_Level48_Sunset_Isles.zip",
+      "bytes": 8222325
+    },
+    {
+      "filename": "BAU_Level_118_The_Campsites_FULL.zip",
+      "bytes": 5594070
+    },
+    {
+      "filename": "BAU_Level_112_Room_of_Mouths_FULL.zip",
+      "bytes": 6680814
+    },
+    {
+      "filename": "BAU_Level_117_Schoolhouse_of_Madness_2.87M.zip",
+      "bytes": 1398710
+    },
+    {
+      "filename": "BAU_Level_108_Swampy_Reservoir_Rebuild.zip",
+      "bytes": 4020165
+    },
+    {
+      "filename": "BAU_Level_78_Space_Station_FULL.zip",
+      "bytes": 2746415
+    },
+    {
+      "filename": "BAU_Level_104_The_Winter_Wasteland_FULL.zip",
+      "bytes": 3282134
+    },
+    {
+      "filename": "BAU_Level_100_Silent_Waves_14.77M.zip",
+      "bytes": 2974137
+    },
+    {
+      "filename": "BAU_Level_89_Visual_Oddity.zip",
+      "bytes": 1154820
+    },
+    {
+      "filename": "BAU_Level_69_Interstate_of_Regret_FULL.zip",
+      "bytes": 4030163
+    },
+    {
+      "filename": "BAU_Station_3417_2.52M.zip",
+      "bytes": 1266691
+    },
+    {
+      "filename": "BAU_Carnival_Glacier_FULL.zip",
+      "bytes": 4510228
+    },
+    {
+      "filename": "BAU_Ancient_House.zip",
+      "bytes": 2657833
+    },
+    {
+      "filename": "BAU_The_Dreamcore_FULL.zip",
+      "bytes": 5292209
+    },
+    {
+      "filename": "BAU_Level_9_1_Crimson_Fields_14M(1).zip",
+      "bytes": 5554430
+    },
+    {
+      "filename": "BAU_Level_Omega_Ouroboros_2.10M.zip",
+      "bytes": 2445234
+    },
+    {
+      "filename": "BAU_Level_Alpha_The_Non_Existent.zip",
+      "bytes": 581305
+    },
+    {
+      "filename": "BAU_Aquacognitivemenental_FULL.zip",
+      "bytes": 2858675
+    },
+    {
+      "filename": "BAU_The_Beginning_White_Door.zip",
+      "bytes": 89025
+    },
+    {
+      "filename": "BAU_The_Whiteout.zip",
+      "bytes": 2038270
+    },
+    {
+      "filename": "BAU_The_Blackout.zip",
+      "bytes": 1393330
+    },
+    {
+      "filename": "BAU_Last_Vessel_Cosmic_FULL.zip",
+      "bytes": 2026800
+    },
+    {
+      "filename": "BAU_The_House_of_History_1.30M.zip",
+      "bytes": 1368459
+    },
+    {
+      "filename": "BAU_Level_I_Enclosed_Consciousness_FULL.zip",
+      "bytes": 3850934
+    },
+    {
+      "filename": "BAU_The_Shady_Grey.zip",
+      "bytes": 2143111
+    },
+    {
+      "filename": "BAU_The_Hub_302_Portals.zip",
+      "bytes": 1782427
+    },
+    {
+      "filename": "BAU_Cabin_Fever_1.36M.zip",
+      "bytes": 1388682
+    },
+    {
+      "filename": "BAU_Level_37_Poolrooms_MEGABUILD.zip",
+      "bytes": 12076961
+    },
+    {
+      "filename": "BAU_Voxel_Renderer_Kit.zip",
+      "bytes": 2628435
+    },
+    {
+      "filename": "BAU_Level_45_Abyss_Inc.zip",
+      "bytes": 1097930
+    },
+    {
+      "filename": "BAU_Level_43_The_Halls_of_Fish_FULL.zip",
+      "bytes": 2504725
+    },
+    {
+      "filename": "BAU_Frontrooms_Before_the_Fall.zip",
+      "bytes": 836901
+    },
+    {
+      "filename": "BAU_Level41_Black_Lake.zip",
+      "bytes": 3189794
+    },
+    {
+      "filename": "BAU_The_Last_Train_2.23M.zip",
+      "bytes": 1600758
+    },
+    {
+      "filename": "BAU_Level_35_Trapped_Inside_Your_Own_Mind.zip",
+      "bytes": 3661834
+    },
+    {
+      "filename": "BAU_Level_34_The_Sewer_Systems_FULL.zip",
+      "bytes": 6171329
+    },
+    {
+      "filename": "BAU_Level27_Bunker_Springs.zip",
+      "bytes": 2576552
+    },
+    {
+      "filename": "BAU_Level_0_The_Prelude_108M.zip",
+      "bytes": 12444252
+    },
+    {
+      "filename": "BAU_Level_23_Petrified_Garden_FULL.zip",
+      "bytes": 4698282
+    },
+    {
+      "filename": "BAU_Level_25_Insert_Coin.zip",
+      "bytes": 2332614
+    },
+    {
+      "filename": "BAU_Level_24_The_Moon_FULL.zip",
+      "bytes": 5684235
+    },
+    {
+      "filename": "BAU_Level21_Numbered_Doors.zip",
+      "bytes": 1480529
+    },
+    {
+      "filename": "BAU_Level_19_The_Dusty_Attic.zip",
+      "bytes": 1527116
+    },
+    {
+      "filename": "BAU_Entities_and_Objects_26.3.zip",
+      "bytes": 88957
+    },
+    {
+      "filename": "BAU_Level_18_Old_Times_FULL.zip",
+      "bytes": 3786171
+    },
+    {
+      "filename": "BAU_Level_16_J_Barry_Institute_FULL.zip",
+      "bytes": 1687523
+    },
+    {
+      "filename": "BAU_Level15_Futuristic_Halls.zip",
+      "bytes": 1759592
+    },
+    {
+      "filename": "BAU_Respawn_Sanctuary_Above_the_Clouds.zip",
+      "bytes": 1061417
+    },
+    {
+      "filename": "BAU_Level_14_Paradise_10M.zip",
+      "bytes": 4693765
+    },
+    {
+      "filename": "BAU_Level_13_Apartment_Complex_FULL.zip",
+      "bytes": 2474134
+    },
+    {
+      "filename": "BAU_Level9_Infinite_Suburbs.zip",
+      "bytes": 1945236
+    },
+    {
+      "filename": "BAU_Level_12_The_Matrix.zip",
+      "bytes": 465283
+    },
+    {
+      "filename": "BAU_Level_07_Thalassic_Abyss_FULL.zip",
+      "bytes": 8287719
+    },
+    {
+      "filename": "BAU_Level_8_Cavernous_Systems_FULL.zip",
+      "bytes": 5765261
+    },
+    {
+      "filename": "BAU_Level4_Abandoned_Office.zip",
+      "bytes": 1863448
+    },
+    {
+      "filename": "BAU_Staff_HQ_Aether_Archive_3.50M.zip",
+      "bytes": 2256966
+    },
+    {
+      "filename": "BAU_Level_02_Pipe_Dreams_FULL.zip",
+      "bytes": 2846347
+    },
+    {
+      "filename": "BAU_Grand_Archive_Flagship_Lobby_2.21M.zip",
+      "bytes": 2536464
+    },
+    {
+      "filename": "BAU_Level_66_Thalassarium_Rebuild.zip",
+      "bytes": 2423502
+    },
+    {
+      "filename": "BAU_Level1_Habitable_Zone.zip",
+      "bytes": 3286955
+    },
+    {
+      "filename": "BAU_Level_99_Ghoul_Town_FULL.zip",
+      "bytes": 3202431
+    },
+    {
+      "filename": "BAU_Level_179_Monimotita_1.72M.zip",
+      "bytes": 2040675
+    },
+    {
+      "filename": "BAU_Level39_Enchanted_Forest.zip",
+      "bytes": 6212628
+    },
+    {
+      "filename": "BAU_Level_9_1_Crimson_Fields_14M.zip",
+      "bytes": 5554430
+    },
+    {
+      "filename": "BAU_Level_36_International_Airport_6.24M.zip",
+      "bytes": 2888679
+    },
+    {
+      "filename": "BAU_Level_716_Purplestained_Niwa_FULL.zip",
+      "bytes": 4839124
+    },
+    {
+      "filename": "BAU_Frontier_650_Solaria_FULL.zip",
+      "bytes": 1784190
+    },
+    {
+      "filename": "BAU_Level_90_Field_of_Stars_8.9M.zip",
+      "bytes": 1966234
+    },
+    {
+      "filename": "BAU_Level_1001_Wonderland_FULL.zip",
+      "bytes": 2692209
+    },
+    {
+      "filename": "BAU_Level_999_Ultimate_Constant_FULL.zip",
+      "bytes": 1836170
+    },
+    {
+      "filename": "BAU_Level_33_Abandoned_Mall_FULL.zip",
+      "bytes": 3186263
+    },
+    {
+      "filename": "BAU_Level_32_Forest_of_the_Skeleton_Queen.zip",
+      "bytes": 2249493
+    },
+    {
+      "filename": "BAU_Level_26_Clock_Tower_FULL.zip",
+      "bytes": 925888
+    },
+    {
+      "filename": "BAU_Level_29_Primordia_FULL.zip",
+      "bytes": 5379257
+    },
+    {
+      "filename": "BAU_Level_604_FULL.zip",
+      "bytes": 117444
+    },
+    {
+      "filename": "BAU_Level_339_FULL.zip",
+      "bytes": 175285
+    },
+    {
+      "filename": "BAU_Level_minus0_FULL.zip",
+      "bytes": 84106
+    },
+    {
+      "filename": "BAU_Level_45_FULL.zip",
+      "bytes": 115479
+    },
+    {
+      "filename": "BAU_Level_06_FULL.zip",
+      "bytes": 83100
+    },
+    {
+      "filename": "BAU_Next_5_Levels_FULL.zip",
+      "bytes": 604840
+    },
+    {
+      "filename": "BAU_Level_6_Lights_Out.zip",
+      "bytes": 433393
+    },
+    {
+      "filename": "BAU_The_Void_FULL.zip",
+      "bytes": 1771856
+    },
+    {
+      "filename": "BAU_SMP_Batch_03_FINAL.zip",
+      "bytes": 167990
+    },
+    {
+      "filename": "BAU_SMP_Batch_02_DELUXE.zip",
+      "bytes": 142269
+    },
+    {
+      "filename": "BAU_SMP_Batch_02.zip",
+      "bytes": 112873
+    },
+    {
+      "filename": "bau-analytics.zip",
+      "bytes": 2629
+    },
+    {
+      "filename": "BAU-Level0-Textures.zip",
+      "bytes": 11495
+    }
+  ],
+  "notes": [
+    "Original archives must be inspected for private configuration or credentials before committing to this public repository.",
+    "No schematic repairs are represented by this inventory."
+  ]
+}
