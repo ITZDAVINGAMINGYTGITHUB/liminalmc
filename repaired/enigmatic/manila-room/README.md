@@ -1,0 +1,7 @@
+# Manila Room R1
+
+Source-backed indoor repair; not deployed. Source: https://backroomsarchiveunit.wikidot.com/manila-room (rewritten by Hikarinu; original Anonymous Fandom User; CC BY-SA 3.0). 36 source tiles reconstructed exactly; original room-only schematic matches. Original 20x20 interior and 7-block headroom reduced to 11x11 and 3. Four tapered connectors, 3 blocks clear width; original outer faces and four openings unchanged. Original upper shell and floor preserved. 1,399 block states changed; 20 air replacements; 5,101 non-air blocks. Thirteen active lower ceiling froglights; estimated light at feet 7–12 and eye 8–13, open-door assumption and conservative opaque-block approximation. All six in-room landmarks connected and unchanged; 244 reachable standing cells. Continuous lowered ceiling. No live import, collision, dynamic lighting or multiplayer test. Sponge v2, DataVersion 4189, 28x9x28, zero offset. SHA256 76973d945d43849cd7cc2f8c1f5eef7495fe29a14d6880307354ac2a5420d7a0.
+
+Staging only: confirm the actual installation origin and original room hash 27ff4f86b3ae0a38770109093f6b0f6ed4678a1e949c321619dc764b4519599f. Back up the bounded room, paste including air (not -a), verify all routes and lighting in Minecraft. Do not replace surrounding maze. Full source/preview ZIP delivered separately; this commit contains the actual schematic and report only. No private deployment coordinates are included.
+
+Next enigmatic candidate: Dreamcore source archive inspection; skip if already handled.
