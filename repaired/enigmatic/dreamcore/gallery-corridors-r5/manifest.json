@@ -1,0 +1,352 @@
+{
+  "source_tiles_verified": 384,
+  "changed": 35136,
+  "emitters": 1189,
+  "landmarks_connected": 28,
+  "controls_preserved": 3,
+  "prior_revisions": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "live_test": false,
+  "patches": [
+    {
+      "file": "Gallery_H_1_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        0
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_1_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        12
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_1_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        0
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_1_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        12
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_1_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        0
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "79dadb1f45c3beb464e732695ae1305efe571c77"
+    },
+    {
+      "file": "Gallery_V_1_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        12
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_2_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        128
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_2_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        140
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_2_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        128
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_2_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        140
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_2_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        128
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "79dadb1f45c3beb464e732695ae1305efe571c77"
+    },
+    {
+      "file": "Gallery_V_2_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        140
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_3_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        256
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_3_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        268
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_3_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        256
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_3_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        268
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_3_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        256
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "79dadb1f45c3beb464e732695ae1305efe571c77"
+    },
+    {
+      "file": "Gallery_V_3_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        268
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "3435d57ef36636b0f98211d696fcae077f9989f7"
+    },
+    {
+      "file": "Gallery_H_4_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        384
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_4_1_R5.schem",
+      "local_origin": [
+        384,
+        7,
+        396
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "be24494f24e95cf86cd46462daa9096b44370d53"
+    },
+    {
+      "file": "Gallery_H_4_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        384
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "d043e6380c86ca190175056a3f27c5703da46776"
+    },
+    {
+      "file": "Gallery_V_4_2_R5.schem",
+      "local_origin": [
+        512,
+        7,
+        396
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "be24494f24e95cf86cd46462daa9096b44370d53"
+    },
+    {
+      "file": "Gallery_H_4_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        384
+      ],
+      "shape_yzx": [
+        1,
+        12,
+        128
+      ],
+      "git_blob_sha": "79dadb1f45c3beb464e732695ae1305efe571c77"
+    },
+    {
+      "file": "Gallery_V_4_3_R5.schem",
+      "local_origin": [
+        640,
+        7,
+        396
+      ],
+      "shape_yzx": [
+        1,
+        116,
+        12
+      ],
+      "git_blob_sha": "be24494f24e95cf86cd46462daa9096b44370d53"
+    }
+  ]
+}

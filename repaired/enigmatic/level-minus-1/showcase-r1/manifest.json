@@ -1,0 +1,62 @@
+{
+  "source_tiles_verified": 1536,
+  "landmarks_connected": 27,
+  "live_test": false,
+  "lighting_complete": false,
+  "patches": [
+    {
+      "file": "Artistic_Showcase_R1.schem",
+      "local_origin": [
+        81,
+        9,
+        7
+      ],
+      "shape_yzx": [
+        10,
+        20,
+        30
+      ],
+      "git_blob_sha": "9073f6e5a3106bbf70d03844b37aa129bbf32c77",
+      "sha256": "9236e90370886e0aa0c2734fc9072ed70632283cbd27674b078e43dac727defe",
+      "old_clearance": 9,
+      "new_clearance": 6,
+      "changed": 650
+    },
+    {
+      "file": "Modern_Showcase_R1.schem",
+      "local_origin": [
+        113,
+        9,
+        7
+      ],
+      "shape_yzx": [
+        7,
+        20,
+        14
+      ],
+      "git_blob_sha": "41a896657982fd85de1386920ecf4fd191666fc5",
+      "sha256": "e8cc84b4df4842b454def79f22b8012084274ca3e7ff6c8c8379f3cfab041462",
+      "old_clearance": 6,
+      "new_clearance": 4,
+      "changed": 332
+    },
+    {
+      "file": "Classical_Showcase_R1.schem",
+      "local_origin": [
+        129,
+        9,
+        7
+      ],
+      "shape_yzx": [
+        7,
+        20,
+        14
+      ],
+      "git_blob_sha": "92134f756abd5e8aa9f2c123f55f6290b70e3200",
+      "sha256": "51ce4d194c82a1e70398d8d9b4f70c1194bcd8ef58fa8180cb053f0bffce8758",
+      "old_clearance": 6,
+      "new_clearance": 4,
+      "changed": 332
+    }
+  ]
+}
