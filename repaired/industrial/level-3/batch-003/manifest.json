@@ -1,0 +1,680 @@
+{
+  "level": 3,
+  "batch": "003",
+  "status": "offline_validated_partial",
+  "full_zip_sha256": "64229fc1e0301448be994e8d12e6d8c1d72d4d7953b872d47edf245b71b3b9e3",
+  "patches": [
+    {
+      "file": "level03_bay_b003_01.schem",
+      "origin": [
+        29200400,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_02.schem",
+      "origin": [
+        29200464,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_03.schem",
+      "origin": [
+        29200528,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_04.schem",
+      "origin": [
+        29200592,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_05.schem",
+      "origin": [
+        29200656,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_06.schem",
+      "origin": [
+        29200720,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_07.schem",
+      "origin": [
+        29200784,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_08.schem",
+      "origin": [
+        29200848,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_09.schem",
+      "origin": [
+        29200912,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_10.schem",
+      "origin": [
+        29200976,
+        37,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_11.schem",
+      "origin": [
+        29200016,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_12.schem",
+      "origin": [
+        29200080,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_13.schem",
+      "origin": [
+        29200144,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_14.schem",
+      "origin": [
+        29200208,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_15.schem",
+      "origin": [
+        29200272,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_16.schem",
+      "origin": [
+        29200336,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_17.schem",
+      "origin": [
+        29200400,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_18.schem",
+      "origin": [
+        29200464,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_19.schem",
+      "origin": [
+        29200528,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_20.schem",
+      "origin": [
+        29200592,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_21.schem",
+      "origin": [
+        29200656,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_22.schem",
+      "origin": [
+        29200720,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_23.schem",
+      "origin": [
+        29200784,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_24.schem",
+      "origin": [
+        29200848,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_25.schem",
+      "origin": [
+        29200912,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_26.schem",
+      "origin": [
+        29200976,
+        37,
+        29200075
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_27.schem",
+      "origin": [
+        29200016,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_28.schem",
+      "origin": [
+        29200080,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_29.schem",
+      "origin": [
+        29200144,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_30.schem",
+      "origin": [
+        29200208,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_31.schem",
+      "origin": [
+        29200272,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_32.schem",
+      "origin": [
+        29200336,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_33.schem",
+      "origin": [
+        29200400,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_34.schem",
+      "origin": [
+        29200464,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_35.schem",
+      "origin": [
+        29200528,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_36.schem",
+      "origin": [
+        29200592,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_37.schem",
+      "origin": [
+        29200656,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_38.schem",
+      "origin": [
+        29200720,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_39.schem",
+      "origin": [
+        29200784,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_40.schem",
+      "origin": [
+        29200848,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_41.schem",
+      "origin": [
+        29200912,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_42.schem",
+      "origin": [
+        29200976,
+        37,
+        29200139
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a3f85a59893caf7644c829f24f2adf881459316b79aea6e780ce696bc381785c"
+    },
+    {
+      "file": "level03_bay_b003_43.schem",
+      "origin": [
+        29200400,
+        59,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a815de56aefa7a918d499bc8b7a7c8bf10c6221dc0c23a222e5bad3974b67b10"
+    },
+    {
+      "file": "level03_bay_b003_44.schem",
+      "origin": [
+        29200464,
+        59,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a815de56aefa7a918d499bc8b7a7c8bf10c6221dc0c23a222e5bad3974b67b10"
+    },
+    {
+      "file": "level03_bay_b003_45.schem",
+      "origin": [
+        29200528,
+        59,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a815de56aefa7a918d499bc8b7a7c8bf10c6221dc0c23a222e5bad3974b67b10"
+    },
+    {
+      "file": "level03_bay_b003_46.schem",
+      "origin": [
+        29200592,
+        59,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a815de56aefa7a918d499bc8b7a7c8bf10c6221dc0c23a222e5bad3974b67b10"
+    },
+    {
+      "file": "level03_bay_b003_47.schem",
+      "origin": [
+        29200656,
+        59,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a815de56aefa7a918d499bc8b7a7c8bf10c6221dc0c23a222e5bad3974b67b10"
+    },
+    {
+      "file": "level03_bay_b003_48.schem",
+      "origin": [
+        29200720,
+        59,
+        29200011
+      ],
+      "size_xyz": [
+        6,
+        6,
+        6
+      ],
+      "sha256": "a815de56aefa7a918d499bc8b7a7c8bf10c6221dc0c23a222e5bad3974b67b10"
+    }
+  ]
+}

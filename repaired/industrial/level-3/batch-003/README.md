@@ -1,0 +1,3 @@
+# Level 3 batch 003
+48 new vestibules, 7488 changed blocks, 96 emitters; 3x3 clearance. Combined 61 patches with disjoint bounds, all original landmarks and approaches retained, water unchanged. Exterior-connected standing cells remain on all four decks (511734, 689497, 116474, 100111); no new exterior air. Global enclosure unresolved.
+Source https://backroomsarchiveunit.wikidot.com/level-3. Full ZIP, generator and simulated previews supplied separately in conversation. Verify source geometry, back up inclusive patch boxes, paste including air in staging and test collision, lights, seams and transitions. No live edits or tests.
