@@ -1,0 +1,55 @@
+{
+  "level": 16,
+  "status": "offline_validated_partial",
+  "source": "https://backroomsarchiveunit.wikidot.com/level-16",
+  "original_geometry_sha256": "c80168e9d15e08840d0958ec76e2cb28e2e9f41b8d5cca9075e5555ea3419efd",
+  "patches": [
+    {
+      "file": "level16_ward_pilot.schem",
+      "origin": [
+        26160106,
+        68,
+        26160026
+      ],
+      "size_xyz": [
+        17,
+        7,
+        31
+      ],
+      "sha256": "2fd211bebce4e08c7df60022e2139f3b1349aa644806b019ef08fcd8bc5588e1"
+    },
+    {
+      "file": "level16_stair_seam_1.schem",
+      "origin": [
+        26160033,
+        76,
+        26160009
+      ],
+      "size_xyz": [
+        23,
+        2,
+        7
+      ],
+      "sha256": "3f9b8c4ca5f6bbb997eb672130f5b41a0b4264b4de0d6305c9802159c954e218"
+    },
+    {
+      "file": "level16_stair_seam_2.schem",
+      "origin": [
+        26160033,
+        88,
+        26160429
+      ],
+      "size_xyz": [
+        23,
+        2,
+        7
+      ],
+      "sha256": "3f9b8c4ca5f6bbb997eb672130f5b41a0b4264b4de0d6305c9802159c954e218"
+    }
+  ],
+  "changed_blocks": 1178,
+  "light_sources": 10,
+  "landmarks": 40,
+  "room_approaches": 600,
+  "zip_sha256": "ec06ac032cc25e13a845df21a6da61d9aeb71444a5705aab9d28b3d1ec02cb77"
+}
