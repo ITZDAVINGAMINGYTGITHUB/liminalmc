@@ -1,0 +1,454 @@
+{
+  "level": "The Dreamcore",
+  "revision": "R4",
+  "source": "https://backroomsarchiveunit.wikidot.com/the-dreamcore",
+  "source_tiles_verified": 384,
+  "prior_revisions_required": [
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "coordinate_system": "relative to verified original installation; origin XYZ; shape YZX",
+  "schematic_format": "Sponge v2",
+  "connected_landmarks": 28,
+  "controls_preserved": 3,
+  "blue_lower_ceiling_holes": 0,
+  "corridor_changed_states": 46816,
+  "corridor_emitters": 697,
+  "gallery_light_blocks": 2557,
+  "gallery_standing_cells": 136460,
+  "minimum_estimated_corridor_feet_light": 5,
+  "minimum_estimated_gallery_feet_light": 5,
+  "minimum_estimated_gallery_eye_light": 6,
+  "live_test": false,
+  "patches": [
+    {
+      "file": "Vertical_1_1_Upper_R4.schem",
+      "local_origin": [
+        0,
+        5,
+        12
+      ],
+      "shape_yzx": [
+        10,
+        116,
+        12
+      ],
+      "sha256": "2fad62a63e7254854b54387a3327ae430bf180bed8600e7279217bf78d069f3d",
+      "git_blob_sha": "d1884b91872ce84a8fa3fb998e36cdc877cc664d",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_1_1_Lower_R4.schem",
+      "local_origin": [
+        0,
+        3,
+        32
+      ],
+      "shape_yzx": [
+        2,
+        96,
+        12
+      ],
+      "sha256": "79c01f3822c8cbc4dfb19aec1f28130db44582a5f9af7640a366893bdc8cedce",
+      "git_blob_sha": "b388d41942b21e1b484c2479df7211758787dbc9",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_2_1_R4.schem",
+      "local_origin": [
+        0,
+        3,
+        140
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "878e178535abed48310c10eadb6a57cab4ec8add5f7ef7c2cf86fbf39d47b9a3",
+      "git_blob_sha": "363b9fbfad5de73fd06f9db2ceed0048c36e142c",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_3_1_R4.schem",
+      "local_origin": [
+        0,
+        3,
+        268
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "878e178535abed48310c10eadb6a57cab4ec8add5f7ef7c2cf86fbf39d47b9a3",
+      "git_blob_sha": "363b9fbfad5de73fd06f9db2ceed0048c36e142c",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_4_1_R4.schem",
+      "local_origin": [
+        0,
+        3,
+        396
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "abb9d364c79d94b29cfbe3fc5582111c875e1d2754603edf022000ab0c9ea1f6",
+      "git_blob_sha": "2a4a5149f3061e097c3397f00a1fe467b14b5ec1",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_1_2_R4.schem",
+      "local_origin": [
+        128,
+        3,
+        12
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "f0c1eb28da97b9be2383910ac22ec78d03a2c20afaf1e7b16315ff2d9746c6cf",
+      "git_blob_sha": "bc58b7f3818fcaeb14d601bc6d5ef4e3252c6a39",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_2_2_R4.schem",
+      "local_origin": [
+        128,
+        3,
+        140
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "f0c1eb28da97b9be2383910ac22ec78d03a2c20afaf1e7b16315ff2d9746c6cf",
+      "git_blob_sha": "bc58b7f3818fcaeb14d601bc6d5ef4e3252c6a39",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_3_2_R4.schem",
+      "local_origin": [
+        128,
+        3,
+        268
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "f0c1eb28da97b9be2383910ac22ec78d03a2c20afaf1e7b16315ff2d9746c6cf",
+      "git_blob_sha": "bc58b7f3818fcaeb14d601bc6d5ef4e3252c6a39",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_4_2_R4.schem",
+      "local_origin": [
+        128,
+        3,
+        396
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "7b6431c2f9b63edebe95a59ea6629b3c5da9a58d8d0c83f5e386e868d0e28cf4",
+      "git_blob_sha": "69d2a41f6fb5166686d5939c8e89ba14d7aeb720",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_1_3_R4.schem",
+      "local_origin": [
+        256,
+        3,
+        12
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "f0c1eb28da97b9be2383910ac22ec78d03a2c20afaf1e7b16315ff2d9746c6cf",
+      "git_blob_sha": "bc58b7f3818fcaeb14d601bc6d5ef4e3252c6a39",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_2_3_R4.schem",
+      "local_origin": [
+        256,
+        3,
+        140
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "f0c1eb28da97b9be2383910ac22ec78d03a2c20afaf1e7b16315ff2d9746c6cf",
+      "git_blob_sha": "bc58b7f3818fcaeb14d601bc6d5ef4e3252c6a39",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_3_3_R4.schem",
+      "local_origin": [
+        256,
+        3,
+        268
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "f0c1eb28da97b9be2383910ac22ec78d03a2c20afaf1e7b16315ff2d9746c6cf",
+      "git_blob_sha": "bc58b7f3818fcaeb14d601bc6d5ef4e3252c6a39",
+      "mode": "include air"
+    },
+    {
+      "file": "Vertical_4_3_R4.schem",
+      "local_origin": [
+        256,
+        3,
+        396
+      ],
+      "shape_yzx": [
+        12,
+        116,
+        12
+      ],
+      "sha256": "7b6431c2f9b63edebe95a59ea6629b3c5da9a58d8d0c83f5e386e868d0e28cf4",
+      "git_blob_sha": "69d2a41f6fb5166686d5939c8e89ba14d7aeb720",
+      "mode": "include air"
+    },
+    {
+      "file": "Northwest_R4.schem",
+      "local_origin": [
+        0,
+        3,
+        0
+      ],
+      "shape_yzx": [
+        12,
+        12,
+        128
+      ],
+      "sha256": "f89f91f256893b274cf1ffefbe10db99087358170ffe1883d901750d5abdb6f3",
+      "git_blob_sha": "b2913e66cb25c98aee9078cf371a24b1dc516594",
+      "mode": "include air"
+    },
+    {
+      "file": "Cloud_Gallery_Light_R4.schem",
+      "local_origin": [
+        396,
+        4,
+        12
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "66dc5d3514eea472633e599a5abb0874e1336ec6bb8ab18eacc2c89ef445e1b4",
+      "git_blob_sha": "c1f3503c024062b3f84c57853d03ea5c1bc820ef",
+      "mode": "air-skip ONLY",
+      "light_blocks": 196
+    },
+    {
+      "file": "Impossible_Living_Room_Light_R4.schem",
+      "local_origin": [
+        524,
+        4,
+        12
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "9e5ce0c6bd68688a7549ba9eaae5c8636660221fece45d0acb62a70913178be2",
+      "git_blob_sha": "88cf306218b2e6db7ef72af214a610151620a0d5",
+      "mode": "air-skip ONLY",
+      "light_blocks": 191
+    },
+    {
+      "file": "False_Suburb_Light_R4.schem",
+      "local_origin": [
+        652,
+        4,
+        12
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "2fc2783eb8b13d6f6a9dd6afd64c6804ec75942a5a4860c5e0c5ce5a6de3c442",
+      "git_blob_sha": "484522a399bb3378d7d35e4d325951b8bbe530e1",
+      "mode": "air-skip ONLY",
+      "light_blocks": 241
+    },
+    {
+      "file": "Sunset_Garden_Light_R4.schem",
+      "local_origin": [
+        396,
+        4,
+        140
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "4cd3f550338c59ca29e4c0712c956d53dae1cc73c790c1ebea9f2c6016ccfa31",
+      "git_blob_sha": "437afb28854aebe22acbc5e20b80587c9cd3d638",
+      "mode": "air-skip ONLY",
+      "light_blocks": 225
+    },
+    {
+      "file": "Checker_Court_Light_R4.schem",
+      "local_origin": [
+        524,
+        4,
+        140
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "578d56381fca44874b21f851807ca67750082e4ef8432da21d176696abde3723",
+      "git_blob_sha": "8dac82faa2ee585defa18464384911ade8e766c4",
+      "mode": "air-skip ONLY",
+      "light_blocks": 205
+    },
+    {
+      "file": "Upside-down_Office_Light_R4.schem",
+      "local_origin": [
+        652,
+        4,
+        140
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "3d39c63cc3c3f8db78e3a777cfea44217f1ab36f59a4a54ee9ad4ac08f1dd044",
+      "git_blob_sha": "6c8947eac2cf7136ffd1389e749fd72e8a5f9b6d",
+      "mode": "air-skip ONLY",
+      "light_blocks": 201
+    },
+    {
+      "file": "Moon_Atrium_Light_R4.schem",
+      "local_origin": [
+        396,
+        4,
+        268
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "43d8c5a8328fe0c4be13765ddb82eae6bf0a9e4b81820f725dbc1dda4ff0e4f7",
+      "git_blob_sha": "03ced175d4a2691e926d5a9e33e9c07cc751d6e5",
+      "mode": "air-skip ONLY",
+      "light_blocks": 225
+    },
+    {
+      "file": "Empty_Station_Light_R4.schem",
+      "local_origin": [
+        524,
+        4,
+        268
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "bd0f084aa83029df969af3b65900370427628bd3327bdf69df021354f602dae0",
+      "git_blob_sha": "bc527e1665ad33de7baf8e9238a6a4af7e1cdf0d",
+      "mode": "air-skip ONLY",
+      "light_blocks": 193
+    },
+    {
+      "file": "Pale_School_Light_R4.schem",
+      "local_origin": [
+        652,
+        4,
+        268
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "1e89d592ad7920fbb38511073022d5ec6e630b995f8104696f1b7fd5f1575c71",
+      "git_blob_sha": "a036865fe4fdfbb9869f502027c5ba925de736b7",
+      "mode": "air-skip ONLY",
+      "light_blocks": 222
+    },
+    {
+      "file": "Giant_Bedroom_Light_R4.schem",
+      "local_origin": [
+        396,
+        4,
+        396
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "9e5ce0c6bd68688a7549ba9eaae5c8636660221fece45d0acb62a70913178be2",
+      "git_blob_sha": "88cf306218b2e6db7ef72af214a610151620a0d5",
+      "mode": "air-skip ONLY",
+      "light_blocks": 191
+    },
+    {
+      "file": "Color_Arcade_Light_R4.schem",
+      "local_origin": [
+        524,
+        4,
+        396
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "c346c01c85c98d18210590a1e91ec3878549b6f7cde3c491e70722dadfd80ceb",
+      "git_blob_sha": "71d85e8a3f650f94c718c7ee32d6b6b9d540115f",
+      "mode": "air-skip ONLY",
+      "light_blocks": 244
+    },
+    {
+      "file": "Bubble_Terminal_Light_R4.schem",
+      "local_origin": [
+        652,
+        4,
+        396
+      ],
+      "shape_yzx": [
+        2,
+        116,
+        116
+      ],
+      "sha256": "76e56a96c809c5c9a0bf43966e7bdaa43357b0e5c987826dc8a8b3c89943c3ee",
+      "git_blob_sha": "85aef2b624b3f6b989e20937cab035e717252bde",
+      "mode": "air-skip ONLY",
+      "light_blocks": 223
+    }
+  ]
+}
