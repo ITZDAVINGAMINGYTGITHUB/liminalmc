@@ -1,0 +1,9 @@
+# Dreamcore R3 – blue rows 2–4 batch
+
+Source: https://backroomsarchiveunit.wikidot.com/the-dreamcore (AWriterOn; CC BY-SA 3.0). Source archive reconstructed from 384 original tiles. All nine remaining blue chambers and three horizontal corridor strips exported and verified offline, with prior R1/R2 patches applied in the combined model. 238,039 changed states, 18,632 air replacements, 6,668 functional sea lanterns in lower ceilings, 446 leaf rooms, 111,155 standing cells across patches. All 28 landmarks and three controls preserved. Ceiling clearance 4 blocks; straight corridor widths 5 blocks with wider preserved junctions. Minimum estimated feet/eye light 5/6, conservative opaque-block model. No changes outside the 12 disjoint patch bounds, including prior revisions; 12 surreal galleries unchanged. No live Minecraft test.
+
+## Availability
+Three corridor binaries (identical geometry at distinct local origins) are committed. Nine room binaries, all previews, generator, full manifest and validation are in the separately delivered Dreamcore_Blue_Rows2_to_4_R3.zip (SHA256 f57543107967425209383b51c3cb8520db6c1b80421666d0b93e4e1750464058). Do not mistake this partial GitHub mirror for the complete batch. Extract the complete ZIP and commit the remaining files after checking hashes. 
+
+## Staging
+Translate local origins relative to verified source installation; back up exact cuboids; paste including air, never -a. Verify all 18 intentional room openings, continuous ceilings, vertical corridor transitions, stairs, landmark routes, portal controls and in-game lighting before deployment. Do not edit existing outdoor or gallery geometry. Next: vertical corridor audit and individual surreal gallery scope checks.

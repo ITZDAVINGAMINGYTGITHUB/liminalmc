@@ -1,0 +1,344 @@
+{
+  "source_tiles_verified": 384,
+  "connected_landmarks": 28,
+  "controls_preserved": 3,
+  "live_test": false,
+  "patches": [
+    {
+      "file": "Blue_2_1_R3.schem",
+      "local_origin": [
+        12,
+        3,
+        140
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "0a0a51c5276007bbd69ead8ccb5e1461ae4c8bf4cedb88611f0209ff86c9f77c",
+      "changed": 22517,
+      "air_replacements": 2009,
+      "standing_cells": 11393,
+      "ceiling_emitters": 602,
+      "leaf_rooms": 55,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_2_2_R3.schem",
+      "local_origin": [
+        140,
+        3,
+        140
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "98e70b290408b3d514b67fdc8df4f593f5c5bc1092a4478f8619dac8c7d0ca4b",
+      "changed": 22277,
+      "air_replacements": 2060,
+      "standing_cells": 11479,
+      "ceiling_emitters": 626,
+      "leaf_rooms": 49,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_2_3_R3.schem",
+      "local_origin": [
+        268,
+        3,
+        140
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "8ee7b6dc3c5cd8e3446eb2becbc2d38a99d6ee9e99806f14793d9e639669e836",
+      "changed": 22345,
+      "air_replacements": 2044,
+      "standing_cells": 11452,
+      "ceiling_emitters": 753,
+      "leaf_rooms": 51,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_3_1_R3.schem",
+      "local_origin": [
+        12,
+        3,
+        268
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "cbaa429b9d1e2fe7fa862c1c1f059c0b593ae66998aed504eab2b9367f205529",
+      "changed": 22072,
+      "air_replacements": 2066,
+      "standing_cells": 11532,
+      "ceiling_emitters": 612,
+      "leaf_rooms": 48,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_3_2_R3.schem",
+      "local_origin": [
+        140,
+        3,
+        268
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "cf40b2dbd9d2004764005e750fda3c84a4ec9802b16fe568c8268e8dd577a99e",
+      "changed": 22396,
+      "air_replacements": 2086,
+      "standing_cells": 11448,
+      "ceiling_emitters": 708,
+      "leaf_rooms": 52,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_3_3_R3.schem",
+      "local_origin": [
+        268,
+        3,
+        268
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "71435ec45a40085be38c61e0f0f39bb915ed23b3ab9b0543edcb6307db939e6c",
+      "changed": 22080,
+      "air_replacements": 2060,
+      "standing_cells": 11529,
+      "ceiling_emitters": 730,
+      "leaf_rooms": 46,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_4_1_R3.schem",
+      "local_origin": [
+        12,
+        3,
+        396
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "dcb3db120023863abad04e9b63b61a89b13180031358ab9ef83200376254a276",
+      "changed": 22328,
+      "air_replacements": 2125,
+      "standing_cells": 11481,
+      "ceiling_emitters": 755,
+      "leaf_rooms": 49,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_4_2_R3.schem",
+      "local_origin": [
+        140,
+        3,
+        396
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "1838dd0eb2ca1d3bdcafd5b8b926182f86f88f4afd7814b984b3307cc0e4d475",
+      "changed": 22259,
+      "air_replacements": 2085,
+      "standing_cells": 11486,
+      "ceiling_emitters": 797,
+      "leaf_rooms": 50,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Blue_4_3_R3.schem",
+      "local_origin": [
+        268,
+        3,
+        396
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "fee1d12fc75bbdc96ae25c13ceb005d3948a571c13fe54a5c222652e78114c6a",
+      "changed": 22037,
+      "air_replacements": 2097,
+      "standing_cells": 11552,
+      "ceiling_emitters": 560,
+      "leaf_rooms": 46,
+      "estimated_after_feet": [
+        5,
+        11
+      ],
+      "estimated_after_eye": [
+        6,
+        12
+      ],
+      "availability": "complete ZIP delivered in ChatGPT; binary not yet committed"
+    },
+    {
+      "file": "Horizontal_Row_2_R3.schem",
+      "local_origin": [
+        0,
+        3,
+        128
+      ],
+      "shape_yzx": [
+        12,
+        12,
+        384
+      ],
+      "sha256": "0777294cc8de45f0e1e1b8f0c8f7045337784f5920729b215162085e6d32226a",
+      "changed": 12576,
+      "air_replacements": 0,
+      "standing_cells": 2601,
+      "ceiling_emitters": 175,
+      "straight_clear_width": 5,
+      "estimated_after_feet": [
+        6,
+        11
+      ],
+      "estimated_after_eye": [
+        7,
+        12
+      ],
+      "availability": "committed"
+    },
+    {
+      "file": "Horizontal_Row_3_R3.schem",
+      "local_origin": [
+        0,
+        3,
+        256
+      ],
+      "shape_yzx": [
+        12,
+        12,
+        384
+      ],
+      "sha256": "0777294cc8de45f0e1e1b8f0c8f7045337784f5920729b215162085e6d32226a",
+      "changed": 12576,
+      "air_replacements": 0,
+      "standing_cells": 2601,
+      "ceiling_emitters": 175,
+      "straight_clear_width": 5,
+      "estimated_after_feet": [
+        6,
+        11
+      ],
+      "estimated_after_eye": [
+        7,
+        12
+      ],
+      "availability": "committed"
+    },
+    {
+      "file": "Horizontal_Row_4_R3.schem",
+      "local_origin": [
+        0,
+        3,
+        384
+      ],
+      "shape_yzx": [
+        12,
+        12,
+        384
+      ],
+      "sha256": "0777294cc8de45f0e1e1b8f0c8f7045337784f5920729b215162085e6d32226a",
+      "changed": 12576,
+      "air_replacements": 0,
+      "standing_cells": 2601,
+      "ceiling_emitters": 175,
+      "straight_clear_width": 5,
+      "estimated_after_feet": [
+        6,
+        11
+      ],
+      "estimated_after_eye": [
+        7,
+        12
+      ],
+      "availability": "committed"
+    }
+  ]
+}
