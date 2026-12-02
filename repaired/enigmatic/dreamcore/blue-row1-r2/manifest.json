@@ -1,0 +1,76 @@
+{
+  "source": "BAU_The_Dreamcore_FULL.zip",
+  "source_tiles_verified": 384,
+  "format": "Sponge v2",
+  "data_version": 4189,
+  "patches": [
+    {
+      "file": "Blue_1_2_R2.schem",
+      "local_origin": [
+        140,
+        3,
+        12
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "5b78dd99da40ece86e9929d82815c70c5d4dac4b167e7ae8531a904e013de250",
+      "changed": 22531,
+      "air_replacements": 2073,
+      "standing_cells": 11410,
+      "ceiling_emitters": 666,
+      "leaf_rooms": 54
+    },
+    {
+      "file": "Blue_1_3_R2.schem",
+      "local_origin": [
+        268,
+        3,
+        12
+      ],
+      "shape_yzx": [
+        13,
+        116,
+        116
+      ],
+      "sha256": "95862ff6b0ac16e83ca10a6950d0147cfb8d9465af5300ad77815d7a9447d929",
+      "changed": 22164,
+      "air_replacements": 2100,
+      "standing_cells": 11518,
+      "ceiling_emitters": 579,
+      "leaf_rooms": 48
+    },
+    {
+      "file": "North_Corridor_R2.schem",
+      "local_origin": [
+        128,
+        3,
+        0
+      ],
+      "shape_yzx": [
+        12,
+        12,
+        256
+      ],
+      "sha256": "775edb6bcbf2acaf461bf097c2e95f870c8b298a898c9ae3792d4e6fb90c0871",
+      "changed": 2816,
+      "air_replacements": 0,
+      "standing_cells": 2816,
+      "ceiling_emitters": 102,
+      "clear_width": 11
+    }
+  ],
+  "estimated_after_feet": [
+    5,
+    11
+  ],
+  "estimated_after_eye": [
+    6,
+    12
+  ],
+  "connected_landmarks": 28,
+  "controls_preserved": 3,
+  "live_test": false
+}
