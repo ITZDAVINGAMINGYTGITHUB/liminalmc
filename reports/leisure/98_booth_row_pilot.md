@@ -1,0 +1,2 @@
+# Level 98 Downtown Diner
+Offline pilot: seven booths, 1,141 changed cells, 63 added glowstone, 4-block clearance, estimated 9/10 block light under canopies. All 320 approaches, 34 landmarks and 9 controls preserved. Main roof and perimeter top courses intact. Original 548 tiles validated. Street and other zones untouched. SHA256 6a636cb03c12ee9ae95a70058811841fcf1f485192bfe3365f822b40552d0b06. Source lore: https://backroomsarchiveunit.wikidot.com/level-98. Remaining booths and live tests pending. Back up and stage before pasting with air. No live server edits.
