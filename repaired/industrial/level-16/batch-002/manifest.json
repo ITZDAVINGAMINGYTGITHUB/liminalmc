@@ -1,0 +1,64 @@
+{
+  "level": 16,
+  "status": "offline_validated_partial",
+  "source_geometry_sha256": "c80168e9d15e08840d0958ec76e2cb28e2e9f41b8d5cca9075e5555ea3419efd",
+  "full_zip_sha256": "4696e20a6d7d0939e3aefc1882f5c9411b4124d0b306e7d31a593ba0ca2a85ed",
+  "patches": [
+    {
+      "file": "level16_ward_b002_01.schem",
+      "origin": [
+        26160106,
+        68,
+        26160106
+      ],
+      "size_xyz": [
+        17,
+        7,
+        31
+      ],
+      "sha256": "2fd211bebce4e08c7df60022e2139f3b1349aa644806b019ef08fcd8bc5588e1"
+    },
+    {
+      "file": "level16_ward_b002_02.schem",
+      "origin": [
+        26160106,
+        68,
+        26160186
+      ],
+      "size_xyz": [
+        17,
+        7,
+        31
+      ],
+      "sha256": "2fd211bebce4e08c7df60022e2139f3b1349aa644806b019ef08fcd8bc5588e1"
+    },
+    {
+      "file": "level16_ward_b002_03.schem",
+      "origin": [
+        26160186,
+        80,
+        26160026
+      ],
+      "size_xyz": [
+        17,
+        7,
+        31
+      ],
+      "sha256": "2fd211bebce4e08c7df60022e2139f3b1349aa644806b019ef08fcd8bc5588e1"
+    },
+    {
+      "file": "level16_ward_b002_04.schem",
+      "origin": [
+        26160186,
+        80,
+        26160106
+      ],
+      "size_xyz": [
+        17,
+        7,
+        31
+      ],
+      "sha256": "2fd211bebce4e08c7df60022e2139f3b1349aa644806b019ef08fcd8bc5588e1"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Level 2 standard tunnel batch 002
+24 new nonoverlapping tunnel patches, 10104 changed blocks, 144 sea lanterns, 504 corridor blocks, 3x3 clear cores. Source 810 tiles verified; all 64 landmarks, controls and water retained; no new exterior-connected air. Estimated feet 6–12 and head 7–13. Full verified archive supplied in chat, not uploaded here: Level02_Standard_Tunnel_Repair_002.zip, SHA-256 12ccb51217c6190334282cd60384f567651b9fb3ee037bfbf57032c694d6449c. Source https://backroomsarchiveunit.wikidot.com/level-2. No live tests or edits.
